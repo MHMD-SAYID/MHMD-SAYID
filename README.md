@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-sayed/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mohamed%D9%8D%D9%8Dsayed/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohamedsayed.alkordy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.facebook.com/mohamed.sayid.48689"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </p>
@@ -19,8 +19,6 @@
 - 💼 Backend developer since **May 2025**, working with **.NET (ASP.NET Core)**
 - 🚗 At **DevLoopy**, I worked on a commercial automotive platform: backend architecture, authentication systems, feature development and production debugging
 - 🏗️ I like layered, testable designs (Clean Architecture, repository pattern, DI) and JWT/Identity-based security
-- 🌱 Currently sharpening: system design, performance, Docker and CI/CD
-- 🌍 Open to new opportunities, including internships and further studies abroad
 
 ---
 
@@ -72,17 +70,6 @@ API  →  Application  →  Core (Domain)  ←  Infrastructure
 | **Core** | Entities, interfaces, enums, generic responses |
 | **Infrastructure** | EF Core, repositories, migrations, seeding |
 | **ViewModel** | Request/response DTOs shared across layers |
-
----
-
-## 📌 Featured Projects
-
-<!-- Pin your best repos on your profile, or list them here: -->
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**Project name**](https://github.com/MHMD-SAYID/your-repo) | One line on what it does and why it's interesting | ASP.NET Core · EF Core · PostgreSQL |
-| [**Project name**](https://github.com/MHMD-SAYID/your-repo) | One line on what it does and why it's interesting | ASP.NET Core · JWT · Redis |
 
 ---
 
