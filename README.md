@@ -76,27 +76,13 @@ API  →  Application  →  Core (Domain)  ←  Infrastructure
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MHMD-SAYID&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MHMD-SAYID&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHMD-SAYID&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=MHMD-SAYID&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=MHMD-SAYID&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
-
-<details>
-<summary>🏆 Trophies & contribution stats</summary>
-<br/>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MHMD-SAYID&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="Trophies"/>
-</p>
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=MHMD-SAYID&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repos"/>
-</p>
-
-</details>
 
 ---
 
@@ -105,5 +91,5 @@ API  →  Application  →  Core (Domain)  ←  Infrastructure
 </p>
 
 <p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=MHMD-SAYID&icon=0&color=0" alt="Visitor count"/></a>
+  <img src="https://komarev.com/ghpvc/?username=MHMD-SAYID&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
